@@ -352,13 +352,15 @@ animation:slideIn 1.3s cubic-bezier(.2,.8,.2,1) .25s both}
 .btn-or,.fab,.sub .btn-or{animation:none !important}
 .hdr{backdrop-filter:none !important;-webkit-backdrop-filter:none !important;background:#FFFFFF !important}
 section:not(#accueil),footer{content-visibility:auto;contain-intrinsic-size:auto 700px}
-.hdr-in{flex-wrap:nowrap !important;gap:16px 24px !important}
-.hdr-in .nav{flex-wrap:nowrap !important;gap:8px 22px !important;white-space:nowrap;align-items:center}
-.hdr-in .nav a:not(.btn){font-size:15px}
-.hdr-in .nav .btn{padding:12px 22px !important;font-size:15px !important;white-space:nowrap}
-.hdr-in .logo-img{width:64px !important;height:64px !important}
-.hdr-in .brand-name{font-size:28px !important}
-@media (max-width:1380px){.hdr-in .brand-sub{display:none !important}}
+/* en-tête compact : logo, titre, nom complet et menu sur une seule ligne */
+.hdr-in{flex-wrap:nowrap !important;gap:12px 20px !important;padding:6px 28px !important}
+.hdr-in .nav{flex-wrap:nowrap !important;gap:8px 18px !important;white-space:nowrap;align-items:center;margin-left:auto}
+.hdr-in .nav a:not(.btn){font-size:15px;padding:4px 0}
+.hdr-in .nav .btn{padding:10px 20px !important;font-size:15px !important;white-space:nowrap}
+.hdr-in .logo-img{width:52px !important;height:52px !important}
+.hdr-in .brand-name{font-size:26px !important;line-height:1.05}
+.hdr-in .brand-sub{display:block !important;font-size:10.5px !important;line-height:1.25 !important;letter-spacing:.5px !important;max-width:230px}
+@media (max-width:1180px){.hdr-in .brand-sub{display:none !important}}
 @media (min-width:721px) and (max-width:900px){.hdr-in,.hdr-in .nav{flex-wrap:wrap !important}}
 </helmet>
 
