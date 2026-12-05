@@ -1,0 +1,38 @@
+{
+  "artboards": [
+    {
+      "file": "Artboard-7fgb.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 800,
+      "h": 600,
+      "title": "Artboard 1",
+      "page": "page-8dhtjf",
+      "handmade": true
+    },
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 6400,
+      "title": "Page d'accueil",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  ],
+  "launch": {
+    "view": "focused",
+    "file": "Main.dc.html"
+  },
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page 1"
+    },
+    {
+      "id": "page-8dhtjf",
+      "name": "Page 2"
+    }
+  ]
+}
