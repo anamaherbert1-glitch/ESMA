@@ -219,7 +219,7 @@ animation:slideIn 1.3s cubic-bezier(.2,.8,.2,1) .25s both}
 *,*::before,*::after{animation:none !important;transition:none !important}
 .swoosh path{stroke-dashoffset:0 !important}
 }
-</style>
+
 @keyframes riseL{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes sheen{0%{background-position:200% 0}100%{background-position:-200% 0}}
@@ -351,7 +351,6 @@ animation:slideIn 1.3s cubic-bezier(.2,.8,.2,1) .25s both}
 .blob,.sub .blob{animation:none !important}
 .btn-or,.fab,.sub .btn-or{animation:none !important}
 .hdr{backdrop-filter:none !important;-webkit-backdrop-filter:none !important;background:#FFFFFF !important}
-section:not(#accueil),footer{content-visibility:auto;contain-intrinsic-size:auto 700px}
 /* en-tête compact : logo, titre, nom complet et menu sur une seule ligne */
 .hdr-in{flex-wrap:nowrap !important;gap:12px 20px !important;padding:6px 28px !important}
 .hdr-in .nav{flex-wrap:nowrap !important;gap:8px 18px !important;white-space:nowrap;align-items:center;margin-left:auto}
@@ -362,6 +361,23 @@ section:not(#accueil),footer{content-visibility:auto;contain-intrinsic-size:auto
 .hdr-in .brand-sub{display:block !important;font-size:10.5px !important;line-height:1.25 !important;letter-spacing:.5px !important;max-width:230px}
 @media (max-width:1180px){.hdr-in .brand-sub{display:none !important}}
 @media (min-width:721px) and (max-width:900px){.hdr-in,.hdr-in .nav{flex-wrap:wrap !important}}
+
+/* mobile optimisé */
+@media (max-width:720px){
+#contact a{overflow-wrap:anywhere;word-break:break-word}
+#contact a[href^="tel"]{white-space:nowrap}
+#contact a[href^="mailto"]{font-size:16px !important}
+.stats{grid-template-columns:1fr 1fr !important;gap:18px 14px !important;padding:28px 20px !important}
+.stats .stat-n{font-size:34px !important}
+.hero-ctas .btn-wa{display:none !important}
+.sec-in{padding:40px 20px !important}
+.stack{gap:26px !important}
+.hdr-in{padding:8px 14px !important;gap:10px !important}
+.hdr-in .logo-img{width:42px !important;height:42px !important}
+.hdr-in .brand-name{font-size:22px !important}
+.hdr-in .nav .btn{padding:9px 14px !important;font-size:14px !important}
+}
+</style>
 </helmet>
 
 <div style="font-family: Inter, system-ui, sans-serif; color: #0F1B33; background: #FFFFFF; line-height: 1.6; overflow-x: clip; font-size: 17px">
